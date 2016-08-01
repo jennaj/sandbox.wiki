@@ -21,9 +21,9 @@ _Note: This wiki is a work-in-progress_
  * Tophat(2)
  * Cufflinks
  * Cuffmerge 
- * Cuffdiff
+ * [Cuffdiff](https://github.com/jennaj/support-prior-qa/wiki/RNA-seq:-Cuffdiff)
 
-* **WIP**
+* **Next**
 
 
 
