@@ -12,7 +12,7 @@ _Note: This wiki is a work-in-progress_
 - - -
 
 * **First pass solutions for unexpected results/errors**
- * Sort your inputs
+ * [Sort your inputs](https://github.com/jennaj/support-prior-qa/wiki/Sort-your-inputs)
  * FASTQ format, datatype, and content
  * Custom Genomes/Builds
 
