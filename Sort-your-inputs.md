@@ -9,6 +9,7 @@ Good news! Galaxy includes tools to do this sorting.
 * **SortSam** Best choice for SAM/BAM
 * **Sort BAM dataset** Alternate choice for SAM/BAM
 * **Sort data in ascending or descending order** Best choice for Tabular/BED/Interval/GTF
+* **VCFsort** Best choice for VFC
 
 - - - 
 
