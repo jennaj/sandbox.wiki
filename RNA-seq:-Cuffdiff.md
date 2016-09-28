@@ -10,9 +10,4 @@ Metrics generated in the _Differential Expression Tests_ output datasets are bas
 
 [Direct manual link](http://cole-trapnell-lab.github.io/cufflinks/cuffdiff/index.html#differential-expression-tests)
 
-![Detail](https://github.com/jennaj/support-prior-qa/images/cuffdiff-differential-expression-tests-status.png)
-
----
-
-**Next (in-progress)**
 
