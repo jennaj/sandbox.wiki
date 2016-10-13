@@ -10,10 +10,27 @@ Good news! Galaxy includes tools to do this sorting.
 * **Sort BAM dataset** Alternate choice for SAM/BAM
 * **Sort data in ascending or descending order** Best choice for Tabular/BED/Interval/GTF
 * **VCFsort** Best choice for VFC
+* **From Option Sorting** Some tools have a tool form option to sort inputs during job execution
 
 - - - 
 
 ## Tools and Tool groups that require input sorting
+
+### Htseq_count
+
+Example error on bug report. 
+
+> job info:
+> This job was terminated because it used more memory than it was allocated.
+> Please click the bug icon to report this problem if you need help.
+
+How to sort?
+
+Set this option to **Yes**: _Force sorting of SAM/BAM file by NAME_
+
+If the job still fails for memory after sorting, Section 2.8 of the Galaxy support wiki explains alternatives for working with data/jobs that exceed the compute resources at http://usegalaxy.org (Galaxy Main):
+
+https://wiki.galaxyproject.org/Support
 
 ### NGS: SAMTools (most)
 
