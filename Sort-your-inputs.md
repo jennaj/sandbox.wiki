@@ -8,9 +8,10 @@ Good news! Galaxy includes tools to do this sorting.
 
 * **SortSam** Best choice for SAM/BAM
 * **Sort BAM dataset** Alternate choice for SAM/BAM
-* **Sort data in ascending or descending order** Best choice for Tabular/BED/Interval/GTF
+* **SortBED order the intervals** Best choice for BED/Interval
+* **Sort data in ascending or descending order** Alternate choice for Tabular/BED/Interval/GTF
 * **VCFsort** Best choice for VFC
-* **From Option Sorting** Some tools have a tool form option to sort inputs during job execution
+* **Tool Form Options for Sorting** Some tools have a tool form option to sort inputs during job execution. This uses more resources but is a choice. Whenever possible, _sort inputs before using tools_, especially if jobs are failing for not enough memory resources.
 
 - - - 
 
